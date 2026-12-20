@@ -19,7 +19,7 @@
   /* ---------- smooth scroll ---------- */
   var lenis = null;
   if (!reduce && typeof Lenis !== 'undefined') {
-    lenis = new Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); }, smoothWheel: false });
+    lenis = new Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); }, smoothWheel: true });
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
     gsap.ticker.lagSmoothing(0);
@@ -336,64 +336,6 @@
     });
   }
 
-
-  /* ---------- paged scroll: one gesture = one screen or one section ---------- */
-  (function () {
-    var mq = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 901px)');
-    if (reduce || !lenis) return;
-    var lockUntil = 0, lastWheel = 0, ACC = 0, needFresh = false;
-    function isBusy() { return performance.now() < lockUntil; }
-    var DUR = 1.05;
-    function maxScroll() { return document.documentElement.scrollHeight - window.innerHeight; }
-    function stops() {
-      var vh = window.innerHeight, max = maxScroll(), out = [];
-      $$('main > section, footer.foot').forEach(function (sec) {
-        var T = Math.round(sec.getBoundingClientRect().top + window.scrollY), B = T + sec.offsetHeight;
-        var first = T;
-        if (sec.dataset.fit) { var fe = sec.querySelector(sec.dataset.fit); if (fe) { var fr = fe.getBoundingClientRect(); first = Math.max(T, Math.round(fr.bottom + window.scrollY + 28 - vh)); } }
-        out.push(first);
-        var step = sec.id === 'value' ? vh * 0.6 : vh * 0.92, y = first;
-        while (B - vh - y > vh * 0.3) { y += step; out.push(Math.round(y)); }
-        if (B - vh > y + 40) out.push(Math.round(B - vh));
-      });
-      out = out.map(function (v) { return Math.max(0, Math.min(max, v)); }).sort(function (a, b) { return a - b; });
-      return out.filter(function (v, i) { return i === 0 || v - out[i - 1] > 40; });
-    }
-    function go(dir) {
-      var st = stops(), y = window.scrollY, target = null, i;
-      if (dir > 0) { for (i = 0; i < st.length; i++) if (st[i] > y + 60) { target = st[i]; break; } }
-      else { for (i = st.length - 1; i >= 0; i--) if (st[i] < y - 60) { target = st[i]; break; } }
-      if (target == null) return;
-      lockUntil = performance.now() + DUR * 1000 + 120; needFresh = true;
-      lenis.scrollTo(target, { duration: DUR, easing: function (t) { return t === 1 ? 1 : 1 - Math.pow(2, -9 * t); }, lock: true });
-    }
-    window.addEventListener('wheel', function (e) {
-      if (doc.classList.contains('is-locked')) { e.preventDefault(); return; }
-      if (!mq.matches || e.ctrlKey || menu.classList.contains('is-open')) return;
-      if (e.target.closest && e.target.closest('[data-native-scroll]')) return;
-      e.preventDefault();
-      if (document.getElementById('loader')) return;
-      var now = performance.now(), gap = now - lastWheel; lastWheel = now;
-      if (isBusy()) return;
-      if (needFresh) { if (gap > 160) needFresh = false; else return; }
-      if (gap > 160) ACC = 0;
-      ACC += e.deltaY;
-      if (Math.abs(ACC) >= 20) { var d = ACC > 0 ? 1 : -1; ACC = 0; go(d); }
-    }, { passive: false });
-    window.addEventListener('keydown', function (e) {
-      if (doc.classList.contains('is-locked')) return;
-      if (!mq.matches) return;
-      var t = e.target, tag = (t && t.tagName) || '';
-      if (/INPUT|TEXTAREA|SELECT/.test(tag) || (t && t.getAttribute && t.getAttribute('role') === 'tab') || menu.classList.contains('is-open')) return;
-      var k = e.key, d = 0;
-      if (k === 'ArrowDown' || k === 'PageDown') d = 1; else if (k === 'ArrowUp' || k === 'PageUp') d = -1;
-      else if (k === ' ' && !/BUTTON|A/.test(tag)) d = e.shiftKey ? -1 : 1;
-      else if (k === 'Home') { e.preventDefault(); if (!isBusy()) { lockUntil = performance.now() + 1500; lenis.scrollTo(0, { duration: 1.4, lock: true }); } return; }
-      else if (k === 'End') { e.preventDefault(); if (!isBusy()) { lockUntil = performance.now() + 1500; lenis.scrollTo(maxScroll(), { duration: 1.4, lock: true }); } return; }
-      if (!d) return;
-      e.preventDefault(); if (!isBusy()) go(d);
-    });
-  })();
 
   window.addEventListener('load', function () { ScrollTrigger.refresh(); if (!doc.classList.contains('is-locked') && location.hash && $(location.hash)) setTimeout(function () { goTo(location.hash, true); }, 50); });
 })();

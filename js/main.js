@@ -349,8 +349,10 @@
       var vh = window.innerHeight, max = maxScroll(), out = [];
       $$('main > section, footer.foot').forEach(function (sec) {
         var T = Math.round(sec.getBoundingClientRect().top + window.scrollY), B = T + sec.offsetHeight;
-        out.push(T);
-        var step = sec.id === 'value' ? vh * 0.6 : vh * 0.92, y = T;
+        var first = T;
+        if (sec.dataset.fit) { var fe = sec.querySelector(sec.dataset.fit); if (fe) { var fr = fe.getBoundingClientRect(); first = Math.max(T, Math.round(fr.bottom + window.scrollY + 28 - vh)); } }
+        out.push(first);
+        var step = sec.id === 'value' ? vh * 0.6 : vh * 0.92, y = first;
         while (B - vh - y > vh * 0.3) { y += step; out.push(Math.round(y)); }
         if (B - vh > y + 40) out.push(Math.round(B - vh));
       });

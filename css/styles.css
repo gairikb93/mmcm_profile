@@ -558,3 +558,16 @@ html.is-locked .gate{display:grid}
 .gate .btn[aria-busy="true"]{opacity:.7}
 @media (max-width:600px){.gate__go{justify-self:stretch;justify-content:space-between}}
 @media (prefers-reduced-motion:reduce){.gate.shake .gate__panel{animation:none}}
+
+/* platforms: heading and all four cards fit one screen on desktop */
+@media (min-width:901px){
+  #platforms{padding-block:5.25rem 2.5rem}
+  #platforms .chapter{margin-bottom:var(--space-7)}
+  #platforms .market__head{margin-bottom:var(--space-9)!important;gap:var(--space-9)}
+  #platforms .h-xl{font-size:clamp(2.1rem,1.3rem + 2.4vw,3.4rem)}
+  #platforms .lede{font-size:var(--font-size-lg)}
+  #platforms .market__head .body{margin-top:var(--space-4)!important;font-size:var(--font-size-sm)}
+  #platforms .plat{height:clamp(26rem,calc(100dvh - 17rem),38rem)}
+  #platforms .pnl__big{font-size:var(--font-size-lg)}
+  #platforms .pnl__panel{bottom:9rem}
+}

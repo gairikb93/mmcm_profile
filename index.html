@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMCM | India's automotive circularity orchestrator</title>
+<meta name="description" content="Meta Materials Circular Markets (MMCM) is building the market infrastructure for India's end-of-life vehicles: certificates of deposit, carbon credits, reusable components and RVSF sourcing on one traceable platform.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="MMCM | India's automotive circularity orchestrator">
+<meta property="og:description" content="India's first platform combining circular economy and carbon reduction. Close to 15 crore ELVs will reach end of life by 2035.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/is-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.replace('no-js','js');try{if(sessionStorage.getItem('mmcm-unlocked')!=='1')document.documentElement.classList.add('is-locked')}catch(e){document.documentElement.classList.add('is-locked')}if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduce');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Meta Materials Circular Markets","alternateName":"MMCM","description":"India's automotive circularity orchestrator: market infrastructure for end-of-life vehicles.","founder":{"@type":"Person","name":"Nitin Chitkara","jobTitle":"CEO"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-help">
+  <div class="gate__panel">
+    <img class="gate__logo" src="assets/mmcm-wordmark-white.png" alt="Meta Materials Circular Markets" width="900" height="229">
+    <p class="label"><b>Restricted access</b> &nbsp;/&nbsp; FY 2027 corporate profile</p>
+    <h2 id="gate-title" class="gate__title">Enter The Password</h2>
+    <p id="gate-help" class="gate__help">This profile is shared with invited readers only.</p>
+    <form id="gateForm" class="gate__form" novalidate autocomplete="off">
+      <label for="gatePw" class="gate__label">Password</label>
+      <div class="gate__field">
+        <input id="gatePw" name="password" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="gateErr" required>
+        <button type="button" class="gate__eye" id="gateEye" aria-pressed="false" aria-controls="gatePw">Show</button>
+      </div>
+      <p class="gate__err" id="gateErr" role="alert"></p>
+      <button class="btn btn--solid gate__go" id="gateGo" type="submit">Unlock <span class="arr" aria-hidden="true">&rarr;</span></button>
+    </form>
+  </div>
+</div>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__in">
+    <img class="loader__logo" src="assets/mmcm-wordmark-white.png" alt="" width="900" height="229">
+    <div class="loader__bar"><i></i></div>
+    <div class="loader__meta label"><span>Corporate profile</span><span>FY 2027</span></div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav__bg"></div>
+  <div class="nav__bar">
+    <a class="nav__logo" href="#top" aria-label="MMCM, back to top"><img src="assets/mmcm-wordmark-white.png" alt="Meta Materials Circular Markets" width="900" height="229"></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#market" data-t="Market"><span>Market</span></a>
+      <a href="#policy" data-t="Policy"><span>Policy</span></a>
+      <a href="#platforms" data-t="Platforms"><span>Platforms</span></a>
+      <a href="#traction" data-t="Traction"><span>Traction</span></a>
+      <a href="#team" data-t="Team"><span>Team</span></a>
+      <a href="#recognition" data-t="Recognition"><span>Recognition</span></a>
+      <a href="#financials" data-t="Financials"><span>Financials</span></a>
+    </nav>
+    <a class="btn nav__cta" href="#contact">Request the memorandum <span class="arr" aria-hidden="true">&rarr;</span></a>
+    <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+</header>
+
+<div class="menu" id="menu" aria-label="Menu">
+  <a href="#market">Market <small>01</small></a>
+  <a href="#policy">Policy <small>02</small></a>
+  <a href="#opportunity">Opportunity <small>03</small></a>
+  <a href="#platforms">Platforms <small>05</small></a>
+  <a href="#traction">Traction <small>06</small></a>
+  <a href="#team">Team <small>08</small></a>
+  <a href="#recognition">Recognition <small>09</small></a>
+  <a href="#financials">Financials <small>11</small></a>
+  <a href="#contact">Request the memorandum <small>&rarr;</small></a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero section" id="top" aria-labelledby="h1">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__ring" aria-hidden="true">
+    <svg viewBox="0 0 800 800" fill="none" stroke="currentColor">
+      <g class="r-spin" id="ringSpin">
+        <circle cx="400" cy="400" r="392" stroke-opacity=".16" stroke-width="1" stroke-dasharray="2 10"/>
+        <circle cx="400" cy="400" r="330" stroke-opacity=".28" stroke-width="1"/>
+      </g>
+      <g id="ringTicks" stroke-opacity=".5" stroke-width="2"></g>
+      <path id="ringArc" d="M400 28 A372 372 0 1 1 142 668" stroke-width="10" stroke-linecap="butt" pathLength="1"/>
+      <g class="r-arrow" id="ringArrow"><path d="M142 668 l-4 -52 M142 668 l50 -12" stroke-width="10" stroke-linecap="butt"/></g>
+      <circle cx="400" cy="400" r="250" stroke-opacity=".12" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="wrap hero__top" style="padding-top:0">
+    <p class="label" data-intro><b>Corporate profile</b> &nbsp;/&nbsp; FY 2027</p>
+    <p class="label" data-intro style="text-align:right">Meta Materials<br>Circular Markets</p>
+  </div>
+  <div class="wrap hero__body">
+    <h1 id="h1" data-split data-intro-h>India's automotive circularity <em>orchestrator.</em></h1>
+    <div class="hero__sub">
+      <p data-intro>India's first platform combining circular economy and carbon reduction.</p>
+      <div class="scrollcue label" data-intro><i aria-hidden="true"></i><span>Scroll</span></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:0">
+    <div class="hero__stats" data-intro>
+      <div><span class="stat__n num"><span data-count="4" data-dec="0">4</span><small>lakh+</small></span><span class="stat__l">Certificates of deposit traded on DigiELV</span></div>
+      <div><span class="stat__n num"><span data-count="75" data-dec="0">75</span><small>%</small></span><span class="stat__l">Operational RVSFs connected with MMCM</span></div>
+      <div><span class="stat__n num"><span data-count="350" data-dec="0">350</span><small>+</small></span><span class="stat__l">OEM dealers connected</span></div>
+      <div><span class="stat__n num"><small style="margin:0 .1em 0 0">~</small><span data-count="25000" data-dec="0">25,000</span></span><span class="stat__l">Carbon credits in the first batch issued</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 MARKET ============ -->
+<section class="section" id="market" aria-labelledby="h-market">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>01</b><span>ELV market outlook</span></div>
+    <div class="market__head">
+      <div>
+        <h2 class="h-xl" id="h-market" data-split>Close to 15 crore vehicles will reach end of life by 2035.</h2>
+        <p class="bignum num" aria-hidden="true" data-rv>9<span>%</span></p>
+        <p class="label" style="margin-top:var(--space-6)" data-rv>Annual growth in ELV volume</p>
+      </div>
+      <div data-rv>
+        <p class="lede">A large pool of vehicles leaves room for many new businesses.</p>
+        <p class="body" style="margin-top:var(--space-8)">Sourcing those ELVs, reusable parts, material recovery, environmental assets and cleaner mobility all grow with it.</p>
+      </div>
+    </div>
+
+    <div class="market__grid">
+      <figure class="fig" data-rv>
+        <figcaption class="fig__title label"><span>Total ELV volume projection</span><span>Lakh units</span></figcaption>
+        <div data-chart="elv-line" role="img" aria-label="Line chart. Total ELV volume rises from 87 lakh units in 2025 to 201 lakh units in 2035."></div>
+        <div style="height:2.2rem"></div>
+      </figure>
+      <figure class="fig" data-rv>
+        <figcaption class="fig__title label"><span>End-of-life vehicle age by country</span><span>Years</span></figcaption>
+        <div data-chart="age" role="img" aria-label="Bar chart of the age at which vehicles are treated as end of life. India 20 years, Canada 17, Portugal and Austria 15, Japan 12, most of Europe 10, Germany 8."></div>
+        <p class="src" style="margin-top:var(--space-8)">India lets vehicles run longest before they are treated as end of life. The backlog is arriving now.</p>
+      </figure>
+    </div>
+
+    <div class="market__grid" style="grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-top:var(--space-12)">
+      <div data-rv>
+        <h3 class="h-lg">India's ELV ecosystem is geared towards greater circularity and more organised play.</h3>
+        <p class="body" style="margin-top:var(--space-9)">Historical vehicle sales indicate an imminent surge in end-of-life vehicles, with over 1 crore vehicles older than 20 years expected to require scrapping every year.</p>
+      </div>
+      <figure class="fig" data-rv>
+        <figcaption class="fig__title label"><span>India's domestic vehicle sales</span><span>Lakh units</span></figcaption>
+        <div data-chart="sales" role="img" aria-label="Bar chart of India's domestic vehicle sales in lakh units: 48 in FY00, 79 in FY05, 123 in FY10, 198 in FY15, 216 in FY20, 212 in FY23, 256 in FY25."></div>
+        <div style="height:2.2rem"></div>
+        <p class="src" style="margin-top:var(--space-6)">BS III norms mandated nationwide, Oct 2010. BS IV norms mandated nationwide, Apr 2017.</p>
+      </figure>
+    </div>
+    <p class="src" data-rv><b>Sources.</b> Deloitte analysis (ELV volume projection, lakh units; 15 crore is the cumulative total for 2025 to 2035, with years between data points interpolated). SIAM reports, market insights, Deloitte analysis.</p>
+  </div>
+</section>
+
+<!-- ============ 02 POLICY ============ -->
+<section class="section paper" id="policy" aria-labelledby="h-policy">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>02</b><span>Policy timeline</span></div>
+    <div class="policy__grid">
+      <div class="policy__sticky">
+        <h2 class="h-xl" id="h-policy" data-split>Strong regulatory tailwinds supporting formal ELV scrapping.</h2>
+        <p class="body" style="margin-top:var(--space-9)" data-rv>Eight notifications, schemes and orders since 2021 move vehicles out of informal channels and into registered scrapping facilities.</p>
+      </div>
+      <ol class="pol">
+        <li data-rv><span class="pol__n num">1</span><div><h3>RVSF and ATS Rules, 2021</h3><span class="pol__d">Notified 23 Sep 2021 &nbsp;/&nbsp; In force 25 Sep 2021</span><p>Sets up registered scrapping facilities (RVSFs) and automated testing stations (ATS).</p></div></li>
+        <li data-rv><span class="pol__n num">2</span><div><h3>Scrapping incentives (CoD)</h3><span class="pol__d">Notified 4 to 5 Oct 2021 &nbsp;/&nbsp; In force 1 Apr 2022</span><p>New-vehicle buyers with a Certificate of Deposit get a registration fee waiver and up to 25% road-tax concession (15% for transport).</p></div></li>
+        <li data-rv><span class="pol__n num">3</span><div><h3>Mandatory ATS fitness tests</h3><span class="pol__d">Notified 5 Apr 2022 &nbsp;/&nbsp; Mandatory Oct 2024</span><p>Fitness certificates only through automated testing stations; unfit vehicles move toward scrapping.</p></div></li>
+        <li data-rv><span class="pol__n num">4</span><div><h3>15-year limit for govt vehicles</h3><span class="pol__d">Notified 24 Nov 2022</span><p>Registration of government vehicles is not renewed after 15 years; they go to RVSFs.</p></div></li>
+        <li data-rv><span class="pol__n num">5</span><div><h3>PM E-DRIVE e-truck incentive (MHI)</h3><span class="pol__d">Scheme 29 Sep 2024 &nbsp;/&nbsp; E-trucks 10 Jul 2025</span><p>The Ministry of Heavy Industries pays the e-truck incentive only against an RVSF scrapping certificate (CoD) for an old ICE truck.</p></div></li>
+        <li data-rv><span class="pol__n num">6</span><div><h3>EPR for End-of-Life Vehicles</h3><span class="pol__d">Notified 6 Jan 2025 &nbsp;/&nbsp; In force 1 Apr 2025</span><p>Producers get scrapping targets and buy EPR certificates from registered scrapping facilities.</p></div></li>
+        <li data-rv><span class="pol__n num">7</span><div><h3>50% tax rebate: BS-I and BS-II</h3><span class="pol__d">Draft 24 Jan 2025 &nbsp;/&nbsp; States from Sep 2025</span><p>MoRTH proposes up to 50% road-tax rebate on a new vehicle against a CoD for BS-I and older, and BS-II medium and heavy vehicles.</p></div></li>
+        <li data-rv><span class="pol__n num">8</span><div><h3>PARIVARTAN (Delhi-NCR)</h3><span class="pol__d">Cabinet 3 Jun 2026 &nbsp;/&nbsp; Delhi 20 Jul 2026</span><p>Centre-backed scheme: tax and fee waivers for scrapping BS-IV or older trucks and buses. Outlay &#8377;9,585 Cr.</p></div></li>
+      </ol>
+    </div>
+    <p class="src" data-rv><b>Sources.</b> MoRTH gazette notifications (GSR 652, 653, 714, 720, 845), PIB, MoEFCC S.O. 98(E) of 6 Jan 2025, NGT and Supreme Court orders as cited in Parliament replies, MoHUA and Delhi Government (PARIVARTAN); MHI PM E-DRIVE notifications (S.O. 4259(E), S.O. 3081(E)); MoRTH draft notification of 24 Jan 2025 (MV tax rebate); Madhya Pradesh Cabinet, 9 Sep 2025; Gujarat Ports and Transport Department (Oct 2026).</p>
+  </div>
+</section>
+
+<!-- ============ 03 OPPORTUNITY ============ -->
+<section class="section" id="opportunity" aria-labelledby="h-opp">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>03</b><span>Organised-channel ELV volume</span></div>
+    <div class="market__head">
+      <h2 class="h-xl" id="h-opp" data-split>Formal ELV scrapping growth is inevitable, and every vehicle unlocks value.</h2>
+      <div data-rv>
+        <p class="lede">From 4 lakh ELVs in 2026 to 64 lakh ELVs by 2035.</p>
+        <p class="body" style="margin-top:var(--space-8)">The share of ELVs scrapped in RVSFs climbs from 4% to 32% across the same window.</p>
+      </div>
+    </div>
+    <div class="market__grid">
+      <figure class="fig" data-rv>
+        <figcaption class="fig__title label"><span>ELV volume in organised channel</span><span>Lakh units</span></figcaption>
+        <div data-chart="organised" role="img" aria-label="Stacked bar chart of ELV volume in the organised channel, in lakh units: 4 in 2026, 7 in 2027, 12 in 2028, 24 in 2030, 50 in 2032 and 64 in 2035, dominated by two wheelers and passenger vehicles."></div>
+        <div style="height:2.2rem"></div>
+        <div class="legend" data-legend="organised"></div>
+      </figure>
+      <div data-rv>
+        <p class="label" style="margin-bottom:var(--space-7)">Opportunity size from organised-channel ELVs, 2026 to 2030</p>
+        <ul class="kvl" style="border-top:1px solid var(--ink)">
+          <li class="asset"><span class="asset__n">Certificates of Deposit</span><span class="asset__v num">4 <i>to</i> 24 <small>lakh</small></span></li>
+          <li class="asset"><span class="asset__n">ELV carbon credits</span><span class="asset__v num">2.0 <i>to</i> 10.2 <small>lakh</small></span></li>
+          <li class="asset"><span class="asset__n">Reusable components</span><span class="asset__v num">&#8377;380 <i>to</i> &#8377;1,200 <small>Cr</small></span></li>
+          <li class="asset"><span class="asset__n">Secondary materials <em>ferrous 65%, aluminium 7%, copper 1%</em></span><span class="asset__v num">3.01 <i>to</i> 16.45 <small>lakh t</small></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="src" data-rv><b>Sources.</b> MMCM Information Memorandum (19 Nov), ELV volume in organised channel, lakh units (2035 total of 64 as shown; segments rounded). Asset sizes are MMCM estimates for 2026 vs 2030. ELV carbon credits = ELV volume by vehicle type x credits per vehicle (passenger 0.5, 2W 0.1, 3W 0.2, CV 3.5). Secondary materials = ELV volume x vehicle weight (2W 0.1 t, 3W 0.35 t, passenger 1.03 t, CV 10 t) x 73% recovered metals (65% steel, 7% aluminium, 1% copper); t = tonnes. Reusable components = ELV volume x value of reusable components per vehicle (passenger &#8377;9,500, CV &#8377;15,500, 2W and 3W taken as zero).</p>
+  </div>
+</section>
+
+<!-- ============ DECODE (signature) ============ -->
+<section class="section decode forest" id="value" aria-labelledby="h-decode">
+  <div class="decode__pin" id="decodePin">
+    <div class="wrap" style="width:100%">
+      <div class="decode__head">
+        <div>
+          <p class="label" data-rv><b>Value decoded from one ELV scrapped</b> &nbsp;/&nbsp; &#8377;, MMCM estimates</p>
+          <h2 class="h-xl" id="h-decode" style="margin-top:var(--space-7)" data-split>One vehicle. Four streams of value.</h2>
+        </div>
+        <p class="body" data-rv>Each stream rests on a position MMCM already holds, or is building to hold.</p>
+      </div>
+    </div>
+    <div class="wrap car" style="width:100%">
+      <div class="car__total"><span class="label">Combined, indicative</span><b class="num" id="carTotal" aria-live="off">&#8377;55,500</b></div>
+      <svg viewBox="0 0 1200 440" role="img" aria-label="A vehicle silhouette filled in four bands by value: certificate of deposit about 14,000 rupees, carbon credits about 2,000, reusable components about 9,500 and bulk material about 30,000.">
+        <defs><clipPath id="carClip"><path id="carBody" d="M60,318 L60,286 C60,268 74,258 96,252 L238,224 C262,176 300,132 372,116 L612,104 C700,102 780,132 842,184 L998,208 C1074,220 1126,244 1136,276 L1140,318 Z"/></clipPath></defs>
+        <g clip-path="url(#carClip)">
+          <rect x="60" y="90" width="1080" height="240" fill="rgba(255,255,255,.07)"/>
+          <rect class="seg" id="seg0" x="60" y="90" width="272" height="240" fill="#007AFF"/>
+          <rect class="seg" id="seg1" x="332" y="90" width="39" height="240" fill="#ffffff"/>
+          <rect class="seg" id="seg2" x="371" y="90" width="185" height="240" fill="#0ADADA"/>
+          <rect class="seg" id="seg3" x="556" y="90" width="584" height="240" fill="#0A0A0A"/>
+        </g>
+        <path class="body-line" d="M60,318 L60,286 C60,268 74,258 96,252 L238,224 C262,176 300,132 372,116 L612,104 C700,102 780,132 842,184 L998,208 C1074,220 1126,244 1136,276 L1140,318 Z"/>
+        <path class="body-line" d="M312,198 C330,158 352,138 392,130 L600,122 L600,198 Z M628,122 C700,126 758,150 806,198 L628,198 Z" opacity=".5"/>
+        <g id="wheelA"><circle cx="268" cy="322" r="76" fill="#0A0A0A"/><circle class="wheel" cx="268" cy="322" r="62"/><g class="hubg"><circle class="hub" cx="268" cy="322" r="30"/><path class="hub" d="M268 292v60M238 322h60M247 301l42 42M289 301l-42 42"/></g></g>
+        <g id="wheelB"><circle cx="930" cy="322" r="76" fill="#0A0A0A"/><circle class="wheel" cx="930" cy="322" r="62"/><g class="hubg"><circle class="hub" cx="930" cy="322" r="30"/><path class="hub" d="M930 292v60M900 322h60M909 301l42 42M951 301l-42 42"/></g></g>
+        <path d="M0 398H1200" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+      </svg>
+    </div>
+    <div class="wrap" style="width:100%">
+      <ul class="streams" id="streams">
+        <li class="stream" style="--sw:#007AFF"><i></i><h3>Certificate of Deposit</h3><span class="v num">~&#8377;14,000</span><p><b>MOAT</b> India's only MoRTH-authorised CD platform, 350+ OEM dealers connected.</p></li>
+        <li class="stream" style="--sw:#ffffff"><i></i><h3>Carbon credits</h3><span class="v num">~&#8377;2,000</span><p><b>MOAT</b> First new asset class on ELVs, a carbon methodology for material recovery.</p></li>
+        <li class="stream" style="--sw:#0ADADA"><i></i><h3>Reusable components</h3><span class="v num">~&#8377;9,500</span><p><b>UPCOMING MOAT</b> New grading and standards, plus an industry association for acceptance across stakeholders.</p></li>
+        <li class="stream" style="--sw:#0A0A0A"><i></i><h3>Bulk material</h3><span class="v num">~&#8377;30,000</span><p><b>UPCOMING MOAT</b> The same grading, standards and industry association cover bulk material.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 CAPABILITY ============ -->
+<section class="section paper" id="capability" aria-labelledby="h-cap">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>04</b><span>Who we are, our capability</span></div>
+    <div class="pillars">
+      <div>
+        <h2 class="h-xl" id="h-cap" data-split>MMCM is setting the precedent for automotive circularity.</h2>
+        <p class="lede" style="margin-top:var(--space-9)" data-rv>India's market architect, building what the industry will need next, and building it first.</p>
+        <p class="body" style="margin-top:var(--space-8)" data-rv>ELVs are growing fast, but India still lacks the formal structure to capture their fair value.</p>
+      </div>
+      <ul class="pillar-list">
+        <li data-rv><h3><span>A</span>Market infrastructure</h3><p>We are building the market infrastructure to solve this, helping the market formalise.</p></li>
+        <li data-rv><h3><span>B</span>Digital assets</h3><p>We create digital assets that never existed before, and help the industry monetise them.</p></li>
+        <li data-rv><h3><span>C</span>Traceability</h3><p>We bring traceable infrastructure to registered facilities.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 PLATFORMS ============ -->
+<section class="section" id="platforms" aria-labelledby="h-plat">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>05</b><span>Opportunities and business model</span></div>
+    <div class="market__head" style="margin-bottom:var(--space-11)">
+      <h2 class="h-xl" id="h-plat" data-split>Four platforms that create and run these markets.</h2>
+      <div data-rv>
+        <p class="lede">One vehicle, four platforms.</p>
+        <p class="body" style="margin-top:var(--space-8)">Each one turns an ELV opportunity into an asset, a standard or a market. Fees on every trade, subscription and part sold, plus carbon credits once issued.</p>
+      </div>
+    </div>
+    <div class="plat" id="plat" role="group" aria-label="The four MMCM platforms">
+      <div class="pnl" data-rv>
+        <div class="pnl__head"><span class="pnl__no num">P1</span><span class="pnl__status">Live</span></div>
+        <div class="pnl__panel" id="pp-1"><p class="pnl__big">Connects ELV owners to RVSFs and gives MMCM control of the value chain.</p>
+          <dl class="kv"><div><dt>Opportunity</dt><dd>Sourcing marketplace. Built: app and lead funnel.</dd></div><div><dt>Who pays</dt><dd>RVSFs and partners</dd></div><div><dt>How MMCM earns</dt><dd>Commission per vehicle sourced</dd></div></dl></div>
+        <div class="pnl__name"><h3>Mottoflip</h3><small>Sourcing marketplace</small></div>
+        <button class="pnl__hit" aria-expanded="false" aria-controls="pp-1"><span class="sr-only">Mottoflip, sourcing marketplace. Show details</span></button>
+      </div>
+      <div class="pnl" data-rv>
+        <div class="pnl__head"><span class="pnl__no num">P2</span><span class="pnl__status">Live</span></div>
+        <div class="pnl__panel" id="pp-2"><p class="pnl__big">Pioneered the infrastructure to trade automotive circularity certificates. 4 lakh+ CoDs traded.</p>
+          <dl class="kv"><div><dt>Opportunity</dt><dd>Environmental asset marketplace. Established market.</dd></div><div><dt>Who pays</dt><dd>Sellers, buyers, traders, dealers</dd></div><div><dt>How MMCM earns</dt><dd>Transaction charges per CoD trade, onboarding and membership charges</dd></div></dl></div>
+        <div class="pnl__name"><h3>DigiELV</h3><small>Environmental asset marketplace</small></div>
+        <button class="pnl__hit" aria-expanded="false" aria-controls="pp-2"><span class="sr-only">DigiELV, environmental asset marketplace. Show details</span></button>
+      </div>
+      <div class="pnl" data-rv>
+        <div class="pnl__head"><span class="pnl__no num">P3</span><span class="pnl__status">First stores</span></div>
+        <div class="pnl__panel" id="pp-3"><p class="pnl__big">One grading standard, connecting RVSFs to many marketplaces. Rolling out: RVSF stores.</p>
+          <dl class="kv"><div><dt>Opportunity</dt><dd>Reusable components marketplace, RePACT plus a middle layer. Building the supply engine.</dd></div><div><dt>Who pays</dt><dd>RVSFs and parts buyers</dd></div><div><dt>How MMCM earns</dt><dd>Retail: commission plus a certification fee on half the parts. Bulk: a percentage of transaction price.</dd></div></dl></div>
+        <div class="pnl__name"><h3>Reusable components</h3><small>RePACT and the middle layer</small></div>
+        <button class="pnl__hit" aria-expanded="false" aria-controls="pp-3"><span class="sr-only">Reusable components marketplace. Show details</span></button>
+      </div>
+      <div class="pnl" data-rv>
+        <div class="pnl__head"><span class="pnl__no num">P4</span><span class="pnl__status">Issued</span></div>
+        <div class="pnl__panel" id="pp-4"><p class="pnl__big">World's first ELV methodology certified and registered with Cercarbono. First batch of ~25,000 credits issued.</p>
+          <dl class="kv"><div><dt>Opportunity</dt><dd>Carbon projects, methodology CM-WM-ELV-01. A new asset class; more methodologies in development.</dd></div><div><dt>Who pays</dt><dd>Credit buyers</dd></div><div><dt>How MMCM earns</dt><dd>Commission per RVSF</dd></div></dl></div>
+        <div class="pnl__name"><h3>ELV carbon credits</h3><small>CM-WM-ELV-01</small></div>
+        <button class="pnl__hit" aria-expanded="false" aria-controls="pp-4"><span class="sr-only">ELV carbon credits. Show details</span></button>
+      </div>
+    </div>
+    <div class="layer" data-rv>
+      <b><span>AutoLoop</span> &nbsp;the traceability layer under every opportunity</b>
+      <span class="label">Trust layer</span>
+    </div>
+    <p class="src" data-rv>Every revenue line scales with vehicles scrapped. <b>Sources.</b> MMCM DigiELV revenue model (Oct 2026); Mottoflip payment model; Reusable Components Model v63; RVSF commercial structure (Sept 2026).</p>
+  </div>
+</section>
+
+<!-- ============ 06 TRACTION ============ -->
+<section class="section paper" id="traction" aria-labelledby="h-trac">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>06</b><span>Growth story</span></div>
+    <div class="market__head">
+      <div>
+        <h2 class="h-xl" id="h-trac" data-split>The industry and MMCM have both scaled sharply year on year.</h2>
+      </div>
+      <div data-rv>
+        <p class="mult num" aria-hidden="true" style="font-size:var(--font-size-5xl)"><span data-count="12.6" data-dec="1" data-suffix="x">12.6x</span></p>
+        <p class="label" style="margin-top:var(--space-6)">GMV, FY 2024-25 to FY 2025-26</p>
+      </div>
+    </div>
+    <div class="growth__grid">
+      <figure class="fig" data-rv>
+        <figcaption class="fig__title label"><span>GMV by financial year</span><span>&#8377; crore</span></figcaption>
+        <div data-chart="gmv" role="img" aria-label="Bar chart of GMV in rupees crore: 20.95 in FY 2024-25, 264.41 in FY 2025-26 and 490 projected in FY 2026-27."></div>
+        <div style="height:2.2rem"></div>
+        <div class="legend"><span><i style="background:var(--color-text-secondary)"></i>Full year</span><span><i class="proj" style="background-color:var(--color-text-secondary)"></i>Projected</span></div>
+      </figure>
+      <div class="fig" data-rv>
+        <div class="tabs" role="tablist" aria-label="Growth metrics">
+          <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="tp1">CDs</button>
+          <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="tp2" tabindex="-1">DigiELV trades</button>
+          <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="tp3" tabindex="-1">Industry scrapped</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="tp1" aria-labelledby="t1">
+          <p class="label" style="margin-bottom:var(--space-8)">CDs generated on Vahan and coming on DigiELV &nbsp;/&nbsp; numbers</p>
+          <div data-chart="cds" role="img" aria-label="Grouped bars. CDs generated on Vahan: 62,487, 214,444 and 350,188 projected. CDs coming on DigiELV: 18,001, 133,355 and 253,846 projected."></div>
+          <div style="height:2.2rem"></div><div class="legend" data-legend="cds"></div>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="tp2" aria-labelledby="t2" hidden>
+          <p class="label" style="margin-bottom:var(--space-8)">Trades happening on DigiELV &nbsp;/&nbsp; numbers</p>
+          <div data-chart="trades" role="img" aria-label="Bar chart of trades on DigiELV: 25,163, 200,264 and 330,000 projected."></div>
+          <div style="height:2.2rem"></div>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="tp3" aria-labelledby="t3" hidden>
+          <p class="label" style="margin-bottom:var(--space-8)">Vehicles scrapped at RVSFs &nbsp;/&nbsp; numbers</p>
+          <div data-chart="industry" role="img" aria-label="Stacked bars of vehicles scrapped at RVSFs. Private: 62,487, 214,444, 350,188 projected. Government: 12,946, 28,631, 24,756 projected. Defence and impound: 41,442, 89,314, 69,671 projected."></div>
+          <div style="height:2.2rem"></div><div class="legend" data-legend="industry"></div>
+        </div>
+      </div>
+    </div>
+    <p class="src" data-rv><b>Sources.</b> V Scrap portal (industry vehicles scrapped at RVSFs); MMCM data (GMV for each financial year in &#8377; crore; CDs in numbers). FY 2026-27 is a projection. Industry FY 2026-27 is April to November 2026 (private 2,33,459; government 16,504; defence and impound 46,447) annualised x1.5. Government vehicles: 12,946; 28,631; 24,756 (projected). CDs generated on Vahan are private vehicles scrapped.</p>
+
+    <div class="traction" style="margin-top:var(--space-12)">
+      <div data-rv><span class="stat__n num"><span data-count="75" data-dec="0">75</span><small>%</small></span><span class="stat__l">Operational RVSFs connected with MMCM</span></div>
+      <div data-rv><span class="stat__n num"><span data-count="4" data-dec="0">4</span><small>lakh+</small></span><span class="stat__l">CoDs traded</span></div>
+      <div data-rv><span class="stat__n num"><span data-count="5" data-dec="0">5</span><small>lakh+</small></span><span class="stat__l">Users registered</span></div>
+      <div data-rv><span class="stat__n num"><span data-count="350" data-dec="0">350</span><small>+</small></span><span class="stat__l">OEM dealers connected</span></div>
+      <div data-rv><span class="stat__n num"><small style="margin:0 .1em 0 0">~</small><span data-count="25000" data-dec="0">25,000</span></span><span class="stat__l">First batch of credits issued</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 MOAT ============ -->
+<section class="section forest" id="moat" aria-labelledby="h-moat">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>07</b><span>MMCM at a glance</span></div>
+    <div class="market__head">
+      <h2 class="h-xl" id="h-moat" data-split>A fully integrated ELV ecosystem, built to scale automotive circularity.</h2>
+      <p class="lede" data-rv>MMCM enables end-to-end ELV solutions and an ecosystem that rewards sustainable actions globally.</p>
+    </div>
+    <div class="vm">
+      <div data-rv><h3 class="label"><b>Vision</b></h3><p>Empowering a global ecosystem where every sustainable action is recognised and rewarded.</p></div>
+      <div data-rv><h3 class="label"><b>Mission</b></h3><p>The automotive circularity pioneer, developing ecosystems and processes that enhance automotive circularity holistically.</p></div>
+    </div>
+    <div class="moat">
+      <div><h3 class="h-lg" data-split>MMCM's moat</h3></div>
+      <ul>
+        <li data-rv><h3>Digital circularity leadership</h3><p>A unique combination of government linkage, proprietary IP and an integrated system stack that no competitor has.</p></li>
+        <li data-rv><h3>Tech-driven sustainability</h3><p>A distinctive physical and digital platform that links vehicle scrappage with sales, driving sustainable economic outcomes ("sustainomics").</p></li>
+        <li data-rv><h3>ELV ecosystem focus</h3><p>Long-term contracts with RVSFs that give operational advantages, plus a proprietary carbon-credit methodology and dMRV for ELVs.</p></li>
+      </ul>
+    </div>
+    <h3 class="label" style="margin-top:var(--space-12)" data-rv><b>Key market stakeholders</b></h3>
+    <ul class="stk">
+      <li data-rv><b>MoRTH</b><span>Grants authorisation to operate the CoD trading platform</span></li>
+      <li data-rv><b>RVSF</b><span>Operate the scrapping facilities that scrap the ELVs coming into the market</span></li>
+      <li data-rv><b>Auto OEMs</b><span>Need credits and vehicle traceability data to reduce their scope 3 emissions</span></li>
+      <li data-rv><b>Auto dealers</b><span>Tied up with OEMs and transfer CoD benefits to the new car buyer</span></li>
+      <li data-rv><b>Consumer</b><span>Recipient of CoD benefits</span></li>
+      <li data-rv><b>Hard-to-abate sectors</b><span>Need carbon credits to reduce their scope 3 emissions</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 08 TEAM ============ -->
+<section class="section" id="team" aria-labelledby="h-team">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>08</b><span>Team and execution</span></div>
+    <div class="team__head">
+      <h2 class="h-xl" id="h-team" data-split>Leaders who have built national-scale markets before.</h2>
+      <p class="lede" data-rv>Backed by a dedicated team of 50 professionals.</p>
+    </div>
+    <div class="ceo">
+      <div class="ceo__ph" data-rv><img src="assets/team/nitin-chitkara.jpg" alt="Portrait of Nitin Chitkara, CEO of MMCM" width="600" height="600" loading="lazy"></div>
+      <div data-rv>
+        <h3>Nitin<br>Chitkara</h3>
+        <span class="role">CEO</span>
+        <p class="body">20+ years of experience in e-marketplaces; former EVP at NCDEX e-Markets, with a strong track record of building national-scale, high-impact platforms.</p>
+      </div>
+    </div>
+    <h3 class="label" style="margin-top:var(--space-12)" data-rv><b>Core team</b></h3>
+    <div class="crew" style="margin-top:var(--space-9)">
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/prasad-shetty.jpg" alt="Portrait of Prasad Shetty" width="300" height="300" loading="lazy"></div><h3>Prasad Shetty</h3><span class="role">CFO</span><p>CA with 13+ years in finance, taxation and governance; former Associate Director, Finance at Freight Tiger.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/manish-tripathi.jpg" alt="Portrait of Manish Tripathi" width="300" height="300" loading="lazy"></div><h3>Manish Tripathi</h3><span class="role">EVP Business Operations and Relationships</span><p>20 years building platform-led market ecosystems; leads business operations and alliances.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/sriram-iyengar.jpg" alt="Portrait of Sriram Iyengar" width="300" height="300" loading="lazy"></div><h3>Sriram Iyengar</h3><span class="role">SVP Operations</span><p>30 years of experience in tangible markets.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/atul-bhaskar.jpg" alt="Portrait of Atul Bhaskar" width="300" height="300" loading="lazy"></div><h3>Atul Bhaskar</h3><span class="role">SVP Used Components</span><p>25+ years across automotive, OEM, dealership and used-car sectors; leads the Components Marketplace.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/rishikesh-kumar.jpg" alt="Portrait of Rishikesh Kumar" width="300" height="300" loading="lazy"></div><h3>Rishikesh Kumar</h3><span class="role">Sales Head</span><p>17 years of experience across sectors like renewable energy and agritech.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/samir-oza.jpg" alt="Portrait of Samir Oza" width="300" height="300" loading="lazy"></div><h3>Samir Oza</h3><span class="role">VP Technology</span><p>22 years of IT management, with deep expertise across CRM, ERP, BFSI and PMS.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/poorvi-joshi-shenoy.jpg" alt="Portrait of Poorvi Joshi Shenoy" width="300" height="300" loading="lazy"></div><h3>Poorvi Joshi Shenoy</h3><span class="role">Head Carbon</span><p>15+ years in carbon markets, trading and project development; focused on impactful sustainability solutions.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/sehaj-jaggi.jpg" alt="Portrait of Sehaj Jaggi" width="300" height="300" loading="lazy"></div><h3>Sehaj Jaggi</h3><span class="role">Program Manager</span><p>7 years of experience building solutions and industry digital platforms.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/ankita-dargude.jpg" alt="Portrait of Ankita Dargude" width="300" height="300" loading="lazy"></div><h3>Ankita Dargude</h3><span class="role">Program Manager</span><p>Proficient in building B2B and B2C platforms focused on automated workflows.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/abhimanyu-rajawat.jpg" alt="Portrait of Abhimanyu Rajawat" width="300" height="300" loading="lazy"></div><h3>Abhimanyu Rajawat</h3><span class="role">Program Manager</span><p>IIM Udaipur, ex-Cars24.</p></article>
+      <article class="person" data-rv><div class="person__ph"><img src="assets/team/gairik-biswas.jpg" alt="Portrait of Gairik Biswas" width="300" height="300" loading="lazy"></div><h3>Gairik Biswas</h3><span class="role">Head Strategy</span><p>Advisor, Strategy. IIT Kharagpur, IIM Indore. 5+ years in circular economy.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09 RECOGNITION ============ -->
+<section class="section" id="recognition" aria-labelledby="h-rec" style="padding-top:0">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>09</b><span>MMCM in the news</span></div>
+    <h2 class="h-xl" id="h-rec" data-split style="max-width:16ch;margin-bottom:var(--space-11)">Recognised by the people who write the rules.</h2>
+    <div class="news">
+      <figure class="nw nw--hero" data-rv><div class="nw__img"><img src="assets/news/n54.jpg" alt="Union Minister Nitin Gadkari with MMCM leaders at the launch of DigiELV" width="1400" height="855" loading="lazy"></div><figcaption><small>DigiELV launch</small>DigiELV inauguration by Mr. Nitin Gadkari, Hon. Union Minister, MoRTH.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n55.jpg" alt="Nitin Chitkara on stage at the BW Auto World awards" width="1312" height="738" loading="lazy"></div><figcaption><small>Award</small>Mr. Nitin Chitkara, CEO, Meta Materials Circular Markets, joins the elite club of BW Auto World Leadership Award winners: Sustainability Pioneer of the Year.</figcaption></figure>
+      <figure class="nw nw--tall" data-rv><div class="nw__img"><img src="assets/news/n56.jpg" alt="Two MMCM representatives at the COP31 Turkiye backdrop holding a tablet" width="1200" height="1600" loading="lazy"></div><figcaption><small>Carbon credits</small>World's first End of Life Vehicle material recovery carbon credits issued: a landmark for the global recycling industry.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n57.jpg" alt="MMCM and FADA leaders at the dealer membership MoU signing" width="524" height="323" loading="lazy"></div><figcaption><small>Partnership</small>MMCM and FADA MoU signing for the Dealer Membership Program.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n58.jpg" alt="Stage at the India Climate Samman 2026 with the Meta Materials Circular Markets award board" width="1280" height="720" loading="lazy"></div><figcaption><small>Award</small>Recognised with the Circularity Leadership Samman at the India Climate Samman 2026.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n59.jpg" alt="Panel on stage at the SIAM symposium on ELV recycling" width="524" height="323" loading="lazy"></div><figcaption><small>Forum</small>At the 3rd International Symposium for Thriving Eco-Energy in Mobility (ISTEM) by SIAM.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n60.jpg" alt="Speakers lined up on stage at a recycling conference" width="524" height="323" loading="lazy"></div><figcaption><small>Award</small>1st MRAI-MMCM Award Ceremony, following the session "Unlocking Carbon Markets and the Role of Recycling in the Circular Economy".</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n61.jpg" alt="Speakers at the session From Junk to Jumpstart receiving a memento" width="524" height="323" loading="lazy"></div><figcaption><small>Speaker</small>Mr. Nitin Chitkara among the distinguished speakers at the session "From Junk to Jumpstart: How Vehicle Scrappage Revitalizes Retail".</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n62.jpg" alt="Panel discussion on green steel production at Yashobhoomi, New Delhi" width="524" height="323" loading="lazy"></div><figcaption><small>Panel</small>"Green Steel Production: Sustainable Practices and Carbon Reduction" at Yashobhoomi, New Delhi.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n63.jpg" alt="Participants at the ELV Recycling Policy event in New Delhi" width="524" height="323" loading="lazy"></div><figcaption><small>Policy</small>Mr. Chitkara at the event on ELV Recycling Policy, New Delhi.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n64.jpg" alt="Participants around a table at the Climate Policy Conclave roundtable" width="1400" height="933" loading="lazy"></div><figcaption><small>Roundtable</small>Part of the closed roundtable discussion at Climate Policy Conclave 2026 by CMAI.</figcaption></figure>
+      <figure class="nw" data-rv><div class="nw__img"><img src="assets/news/n65.jpg" alt="The Bharat Blockchain Awards 2024 Industry Excellence trophy in the sustainability category" width="558" height="344" loading="lazy"></div><figcaption><small>Award</small>MMCM won the Bharat Blockchain Award 2024 in the Sustainability category for Industry Excellence.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 PARTNERS ============ -->
+<section class="section" id="partners" aria-labelledby="h-par" style="padding-top:var(--space-11)">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>10</b><span>Our partners</span></div>
+    <h2 class="h-xl" id="h-par" data-split style="max-width:14ch">Our prestigious partners.</h2>
+  </div>
+  <div id="marquees" style="margin-top:var(--space-10)"></div>
+</section>
+
+<!-- ============ 11 FINANCIALS ============ -->
+<section class="section paper" id="financials" aria-labelledby="h-fin">
+  <div class="wrap">
+    <div class="chapter label" data-rv><b>11</b><span>Financials and the ask</span></div>
+    <h2 class="h-xl" id="h-fin" data-split style="max-width:16ch">Revenue that scales with every vehicle scrapped.</h2>
+    <div class="fin__grid">
+      <figure class="fig" data-rv>
+        <figcaption class="fig__title label"><span>Revenue by financial year</span><span>&#8377; crore</span></figcaption>
+        <div data-chart="revenue" role="img" aria-label="Bar chart of revenue in rupees crore: 2.13 in FY 2024-25, 15.45 in FY 2025-26 and about 30 projected in FY 2026-27."></div>
+        <div style="height:2.2rem"></div>
+        <p class="src" style="margin-top:var(--space-6)">MMCM revenue (&#8377; crore): sum of quarterly revenue for FY 2024-25 and FY 2025-26; FY 2026-27 is a projection of about &#8377;30 Cr.</p>
+      </figure>
+      <div class="ask" data-rv>
+        <p class="label"><b>The ask</b></p>
+        <p class="ask__n" style="margin-top:var(--space-7);font-size:var(--font-size-4xl);line-height:.95">Scale all four platforms.</p>
+        <p class="body" style="margin-top:var(--space-9)">The amount to be raised and the allocation of funds are set out in the MMCM information memorandum.</p>
+        <ul class="uof" aria-label="Use of funds, by platform">
+          <li><span class="num accent">P1</span><span>Mottoflip</span><em>Sourcing</em></li>
+          <li><span class="num accent">P2</span><span>DigiELV</span><em>Certificates</em></li>
+          <li><span class="num accent">P3</span><span>Components</span><em>Reuse</em></li>
+          <li><span class="num accent">P4</span><span>Carbon</span><em>Credits</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="section foot" id="contact">
+  <div class="wrap">
+    <div class="foot__cta">
+      <h2 class="h-display" data-split>Build the market with us.</h2>
+      <div data-rv>
+        <p class="body" style="margin-bottom:var(--space-9)">Investors, RVSFs, OEMs and policy teams: request the information memorandum and the platform walkthrough.</p>
+        <a class="btn btn--solid" id="cta" href="mailto:investors@mmcm.in?subject=Request%20for%20the%20MMCM%20information%20memorandum">Request the memorandum <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+    <div class="foot__mark"><img src="assets/mmcm-wordmark-white.png" alt="Meta Materials Circular Markets" width="900" height="229" loading="lazy" style="max-width:34rem"></div>
+    <div class="foot__row">
+      <p>&copy; 2026 Meta Materials Circular Markets. FY 2027 corporate profile.</p>
+      <nav aria-label="Footer"><a href="#market">Market</a><a href="#platforms">Platforms</a><a href="#traction">Traction</a><a href="#team">Team</a><a href="#top">Back to top</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/gate.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
